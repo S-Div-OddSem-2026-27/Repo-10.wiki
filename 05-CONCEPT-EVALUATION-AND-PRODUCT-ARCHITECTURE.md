@@ -22,6 +22,9 @@
 
 <img width="482" height="547" alt="4d0e6773-cf17-4de1-9fe6-d5150db9e30e" src="https://github.com/user-attachments/assets/ae067059-d386-4391-8384-0711bd3aaf19" />
 
+DESIGN CHOSEN  
+
+<img width="865" height="1010" alt="46fcff3f-0e94-4afb-b472-7e156670d033" src="https://github.com/user-attachments/assets/2051296c-8ead-48dc-a52d-5fb377357977" />
 
 
  FUNCTION CLUSTERING
