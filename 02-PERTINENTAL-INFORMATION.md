@@ -5,4 +5,4 @@
 (4)Divya](https://github.com/user-attachments/files/33040965/10_robotics_project_models_four_columns.pdf)
 
 
-(5)koushalya](https://github.com/user-attachments/files/33033849/Emotion_Bot_10_Videos_Electrical.pdf)
+(5)koushalya](https://github.com/user-attachments/files/33042074/hand_gesture_emotion_bot_10_video_ideas.pdf)
