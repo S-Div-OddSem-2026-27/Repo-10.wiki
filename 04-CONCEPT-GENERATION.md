@@ -6,4 +6,5 @@ TEAM -10
 
 <img width="1446" height="142" alt="0013f491-d914-40a1-b0a4-20371b278752" src="https://github.com/user-attachments/assets/2bd49d4e-3416-46ed-bf97-2f74cfe6ddfa" />
 
-<img width="1207" height="407" alt="0294c430-ae9f-4979-9770-e4d5f672ce65" src="https://github.com/user-attachments/assets/277d0c2e-73bf-4da8-85d7-32affd49ac80" />
+
+<img width="1024" height="1536" alt="7bef8013-cdaf-4301-8a59-3abee817873e" src="https://github.com/user-attachments/assets/dfacfbfa-35be-4f12-89a5-242a2b9101e9" />
