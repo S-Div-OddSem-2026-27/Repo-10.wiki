@@ -1,5 +1,9 @@
-<img width="1600" height="840" alt="e5d30616-76d2-43ff-973f-512b02654245" src="https://github.com/user-attachments/assets/dcb43e2a-7ad3-43da-b976-2b142c6360a0" />
-<img width="1600" height="403" alt="16a4e057-e231-4ed3-a44d-25152b5bf574" src="https://github.com/user-attachments/assets/ac9c1a9d-d61c-481a-9e82-d8d682abfb8a" />
-<img width="1600" height="366" alt="3a93449d-54ed-444d-8925-21707509452f" src="https://github.com/user-attachments/assets/9920b374-6b80-4716-b9ca-b8c1ed0acc89" />
-<img width="1600" height="281" alt="62c81282-bfbd-4092-97d2-d55b2a5d1ab2" src="https://github.com/user-attachments/assets/e9720ce2-6865-4bdf-90ec-ae1751bb5500" />
-<img width="1195" height="896" alt="image" src="https://github.com/user-attachments/assets/21f61825-ed17-490d-8c38-bd137e413c1a" />
+TEAM -10
+
+<img width="1152" height="527" alt="ffda9a88-baac-4dd9-8b60-9a847b665847" src="https://github.com/user-attachments/assets/c7e57f46-5703-44f7-9383-20b21f7023f0" />
+
+<img width="1600" height="554" alt="05c03f09-7a05-4487-8f6d-a556703e3c50" src="https://github.com/user-attachments/assets/f901ea4b-e605-466b-9623-00bd80094b17" />
+
+<img width="1446" height="142" alt="0013f491-d914-40a1-b0a4-20371b278752" src="https://github.com/user-attachments/assets/2bd49d4e-3416-46ed-bf97-2f74cfe6ddfa" />
+
+<img width="1207" height="407" alt="0294c430-ae9f-4979-9770-e4d5f672ce65" src="https://github.com/user-attachments/assets/277d0c2e-73bf-4da8-85d7-32affd49ac80" />
