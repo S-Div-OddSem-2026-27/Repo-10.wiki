@@ -12,7 +12,7 @@
 
 3)DIVYA'S DESIGN IDEA
 
-<img width="502" height="457" alt="1f05ccf2-8d80-4d28-8a8a-6261eb9a9775" src="https://github.com/user-attachments/assets/d1f339f6-565b-4a23-98e9-9a037a6deab3" />
+<img width="1280" height="648" alt="af4596ad-0cac-4c52-9693-ee9d6042356a" src="https://github.com/user-attachments/assets/b1911b3f-ce5e-4eba-9461-c6a144ea9ca1" />
 
 4)VED'S DESIGN IDEA
 
