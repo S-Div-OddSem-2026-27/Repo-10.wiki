@@ -4,11 +4,15 @@
 
 1) SANGAMESH'S IDEA
 
-<img width="865" height="1010" alt="e5e40bb9-eca4-4622-8226-973ac29fe62f" src="https://github.com/user-attachments/assets/d47c472f-11fa-47f6-a4e2-6fce68fb4227" />
+
+<img width="1200" height="1600" alt="sa" src="https://github.com/user-attachments/assets/abe3f2bb-7b5a-44c0-a252-db7832bd8734" />
+
+
 
 2) RUTWIKS DESIGN IDEA
 
-<img width="492" height="591" alt="71c2b2c1-f34b-443c-b89d-dd96c30faa4a" src="https://github.com/user-attachments/assets/687f7db7-7b62-4bd9-be00-b73151dcc0c4" />
+<img width="865" height="1010" alt="e5e40bb9-eca4-4622-8226-973ac29fe62f" src="https://github.com/user-attachments/assets/d47c472f-11fa-47f6-a4e2-6fce68fb4227" />
+
 
 3)DIVYA'S DESIGN IDEA
 
@@ -24,7 +28,9 @@
 
 DESIGN CHOSEN  
 
-<img width="865" height="1010" alt="46fcff3f-0e94-4afb-b472-7e156670d033" src="https://github.com/user-attachments/assets/2051296c-8ead-48dc-a52d-5fb377357977" />
+
+<img width="1200" height="1600" alt="sa" src="https://github.com/user-attachments/assets/32eecb3a-2512-4309-b484-2683a31c9b38" />
+
 
 
  FUNCTION CLUSTERING
