@@ -52,7 +52,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{color:white;
 	font-weight:700;
 	font-family:Calibri;
@@ -63,14 +63,14 @@ td
 	background:#17365D;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl64
+.xl66
 	{vertical-align:top;
 	border-top:none;
 	border-right:none;
 	border-bottom:.5pt solid #D9E2F3;
 	border-left:none;
 	white-space:normal;}
-.xl65
+.xl67
 	{mso-number-format:"\\₹\#\,\#\#0\.00";
 	vertical-align:top;
 	border-top:none;
@@ -78,7 +78,7 @@ td
 	border-bottom:.5pt solid #D9E2F3;
 	border-left:none;
 	white-space:normal;}
-.xl66
+.xl68
 	{color:windowtext;
 	font-weight:700;
 	font-family:Calibri;
@@ -90,7 +90,7 @@ td
 	border-bottom:.5pt solid #D9E2F3;
 	border-left:none;
 	white-space:normal;}
-.xl67
+.xl69
 	{color:windowtext;
 	font-weight:700;
 	font-family:Calibri;
@@ -110,37 +110,37 @@ td
 <body link=blue vlink=purple>
 
 
-Item | Category | Component | Selected model / specification | Qty | Unit | Purpose | Supply / interface | Unit price (INR) | Line total (INR) |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-1 | Controller | Main controller | ESP32-S3 DevKitC-1 N8R8 | 1 | pc | Main robot controller | 3.3 V GPIO; USB programming |   |   |  
-2 | Actuator | Leg smart servo | Waveshare ST3215, 6–12.6 V   version | 12 | pc | 3 joints × 4 legs | Half-duplex TTL serial bus |   |   |  
-3 | Actuator | Neck/tail servo | SG90 micro servo | 2 | pc | Neck and tail | PWM; regulated 5 V |   |   |  
-4 | Servo interface | Smart servo adapter | Waveshare Bus Servo Adapter A | 1 | pc | ESP32 to ST3215 bus | UART / half-duplex TTL |   |   |  
-5 | Display | OLED | Waveshare 2.42-inch SSD1309 | 1 | pc | Robot face | SPI; VCC, GND, DIN, CLK, CS, DC,   RES |   |   |  
-6 | Camera | Camera module | ArduCAM Mini 2MP Plus OV2640 | 1 | pc | Head camera | SPI + I2C configuration |   |   |  
-7 | Audio input | Microphone breakout | INMP441 I2S | 1 | pc | Voice input | I2S; 3.3 V only |   |   |  
-8 | Audio output | Amplifier breakout | Adafruit MAX98357A | 1 | pc | Speaker driver | I2S; VIN 2.5–5.5 V |   |   |  
-9 | Audio output | Speaker | 4 ohm, 3 W miniature speaker | 1 | pc | Chest speaker | MAX98357A differential output |   |   |  
-10 | Motion sensor | IMU breakout | Adafruit BNO085 | 1 | pc | Motion/orientation sensing | I2C |   |   |  
-11 | Indicators | Red LED | 5 mm or selected panel-mount   type | 1 | pc | Status indicator | GPIO through resistor |   |   |  
-12 | Indicators | Green LED | 5 mm or selected panel-mount   type | 1 | pc | Status indicator | GPIO through resistor |   |   |  
-13 | Indicators | Blue LED | 5 mm or selected panel-mount   type | 1 | pc | Status indicator | GPIO through resistor |   |   |  
-14 | Indicators | LED resistors | 220–330 ohm | 3 | pc | LED current limiting | Series with LED |   |   |  
-15 | Power | Battery pack | 3S Li-ion, 11.1 V nominal / 12.6   V full | 1 | pack | Main power | 3S protected battery system |   |   |  
-16 | Power | BMS | 3S BMS matched to cells and load | 1 | pc | Battery protection | 3S battery management |   |   |  
-17 | Power | Main fuse + holder | DC-rated; rating to be   engineered | 1 | set | Battery protection | Near battery positive |   |   |  
-18 | Power | Servo power distribution | High-current distribution   block/PCB | 1 | pc | Distribute servo power | Separate servo power rail |   |   |  
-19 | Power | Logic buck converter | Input compatible with 3S;   regulated 5 V | 1 | pc | Logic/peripherals | 5 V output |   |   |  
-20 | Power | SG90 buck converter | Input compatible with 3S;   regulated 5 V | 1 | pc | Neck/tail servos | 5 V output |   |   |  
-21 | Power | Branch fuses | DC-rated, values to be   calculated | 1 | set | Branch protection | Battery/servo/logic branches |   |   |  
-22 | Wiring | ST3215 bus cables/connectors | Compatible with servo and   adapter | 1 | set | Servo daisy chain | Bus + power |   |   |  
-23 | Wiring | Power wire | Stranded copper; gauge TBD | 1 | set | Battery/servo power | High-current conductors |   |   |  
-24 | Wiring | Signal harness | Flexible stranded wire | 1 | set | Sensors, UART, I2C, LEDs | Low-current signals |   |   |  
-25 | Mechanical | Aluminium stock | Plate/bar/tube; final sizes per   CAD | 1 | lot | Chassis and leg structure | Cut/drill to final drawings |   |   |  
-26 | Mechanical | 3D printed parts | Material selected for   load/temperature | 1 | lot | Covers and non-primary brackets | 3D printed |   |   |  
-27 | Mechanical | Fasteners and pivots | Screws, nuts, spacers, shafts,   bushings | 1 | lot | Mounting and joint pivots | Dimensions per drawings |   |   |  
-28 | Mechanical | Foot pads | Non-slip elastomer pads | 4 | pc | Robot feet | Mechanical attachment |   |   |  
-  |   |   |   |   |   |   |   | Grand total (INR) |   |  
+Item | Category | Component | Selected model / specification | Qty | Unit | Purpose |   | Unit price (INR) | Line total (INR)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+1 | Controller | Main controller | ESP32-S3 DevKitC-1 N8R8 | 1 | pc | Main robot controller |   |   |  
+2 | Actuator | Leg smart servo | Waveshare ST3215, 6–12.6 V   version | 12 | pc | 3 joints × 4 legs |   |   |  
+3 | Actuator | Neck/tail servo | SG90 micro servo | 2 | pc | Neck and tail |   |   |  
+4 | Servo interface | Smart servo adapter | Waveshare Bus Servo Adapter A | 1 | pc | ESP32 to ST3215 bus |   |   |  
+5 | Display | OLED | Waveshare 2.42-inch SSD1309 | 1 | pc | Robot face |   |   |  
+6 | Camera | Camera module | ArduCAM Mini 2MP Plus OV2640 | 1 | pc | Head camera |   |   |  
+7 | Audio input | Microphone breakout | INMP441 I2S | 1 | pc | Voice input |   |   |  
+8 | Audio output | Amplifier breakout | Adafruit MAX98357A | 1 | pc | Speaker driver |   |   |  
+9 | Audio output | Speaker | 4 ohm, 3 W miniature speaker | 1 | pc | Chest speaker |   |   |  
+10 | Motion sensor | IMU breakout | Adafruit BNO085 | 1 | pc | Motion/orientation sensing |   |   |  
+11 | Indicators | Red LED | 5 mm or selected panel-mount   type | 1 | pc | Status indicator |   |   |  
+12 | Indicators | Green LED | 5 mm or selected panel-mount   type | 1 | pc | Status indicator |   |   |  
+13 | Indicators | Blue LED | 5 mm or selected panel-mount   type | 1 | pc | Status indicator |   |   |  
+14 | Indicators | LED resistors | 220–330 ohm | 3 | pc | LED current limiting |   |   |  
+15 | Power | Battery pack | 3S Li-ion, 11.1 V nominal / 12.6   V full | 1 | pack | Main power |   |   |  
+16 | Power | BMS | 3S BMS matched to cells and load | 1 | pc | Battery protection |   |   |  
+17 | Power | Main fuse + holder | DC-rated; rating to be   engineered | 1 | set | Battery protection |   |   |  
+18 | Power | Servo power distribution | High-current distribution   block/PCB | 1 | pc | Distribute servo power |   |   |  
+19 | Power | Logic buck converter | Input compatible with 3S;   regulated 5 V | 1 | pc | Logic/peripherals |   |   |  
+20 | Power | SG90 buck converter | Input compatible with 3S;   regulated 5 V | 1 | pc | Neck/tail servos |   |   |  
+21 | Power | Branch fuses | DC-rated, values to be   calculated | 1 | set | Branch protection |   |   |  
+22 | Wiring | ST3215 bus cables/connectors | Compatible with servo and   adapter | 1 | set | Servo daisy chain |   |   |  
+23 | Wiring | Power wire | Stranded copper; gauge TBD | 1 | set | Battery/servo power |   |   |  
+24 | Wiring | Signal harness | Flexible stranded wire | 1 | set | Sensors, UART, I2C, LEDs |   |   |  
+25 | Mechanical | Aluminium stock | Plate/bar/tube; final sizes per   CAD | 1 | lot | Chassis and leg structure |   |   |  
+26 | Mechanical | 3D printed parts | Material selected for   load/temperature | 1 | lot | Covers and non-primary brackets |   |   |  
+27 | Mechanical | Fasteners and pivots | Screws, nuts, spacers, shafts,   bushings | 1 | lot | Mounting and joint pivots |   |   |  
+28 | Mechanical | Foot pads | Non-slip elastomer pads | 4 | pc | Robot feet | 0 |   |  
+  |   |   |   |   |   |   |   | Grand total (INR) |  
 
 
 
